@@ -181,27 +181,9 @@ Contributions are welcome! Feel free to:
 
 ## 📄 License
 
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Venkatesh Kondapalli**
 
 🔗 [LinkedIn](https://www.linkedin.com/in/venkatesh-kondapalli)  
 💻 Passionate about AI, ML, and Intelligent Healthcare Systems
 
 ---
 
-## 🌟 Support
-
-If you find this project helpful, please give it a ⭐️ on GitHub!
-
-For questions or support:
-- Open an issue on GitHub
-- Connect on LinkedIn
-
----
-
-**Made with ❤️ for Healthcare Innovation**
