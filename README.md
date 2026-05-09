@@ -182,7 +182,7 @@ Contributions are welcome! Feel free to:
 ## 📄 License
 
 
-🔗 [LinkedIn](https://www.linkedin.com/in/venkatesh-kondapalli)  
+🔗 [LinkedIn]**https://www.linkedin.com/in/palak8kush/**
 💻 Passionate about AI, ML, and Intelligent Healthcare Systems
 
 ---
